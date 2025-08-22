@@ -1,0 +1,8 @@
+http://quality-center.ent.cginet/qcbin/webadmin/#/users,dmzadmin1,DMZAdmin123
+http://quality-center.ent.cginet/qcbin/webrunner/#/login,dmzadmin1,DMZAdmin123
+https://158.234.100.136/qcbin/webadmin/#/users,dmzadmin,DMZAdmin123
+https://158.234.100.136/qcbin/webrunner/#/users,dmzadmin,DMZAdmin123
+https://eu.sharepoint.ent.cgi.com/sites/60846/RequestCenter/Lists/Project%20creation%20request/Public%20View.aspx
+https://eu.sharepoint.ent.cgi.com/sites/60846/RequestCenter/Lists/User%20management%20form/AllItems.aspx
+https://eu.sharepoint.ent.cgi.com/sites/60846/RequestCenter/Lists/QTP%20using%20form/Public%20View.aspx
+https://eu.sharepoint.ent.cgi.com/sites/60846/RequestCenter/Lists/Problem%20declaration%20form/Public%20View.aspx
